@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blood Donation Awareness - Give Blood, Save Lives</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #d9534f; /* Red for blood */
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+        }
+        nav {
+            background-color: #c9302c; /* Slightly darker red */
+            padding: 0.5rem 0;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            display: inline-block;
+        }
+        nav a:hover {
+            background-color: #a94442;
+        }
+        .container {
+            width: 80%;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        h1, h2 {
+            color: #d9534f;
+        }
+        .importance-section {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        .importance-section img {
+            width: 150px; /* Adjust size as needed */
+            height: auto;
+            margin-right: 20px;
+            border-radius: 5px;
+        }
+        .cta-button {
+            display: inline-block;
+            background-color: #5cb85c; /* Green for call to action */
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+        .cta-button:hover {
+            background-color: #4cae4c;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Blood Donation Awareness</h1>
+        <p>Your blood can save a life! Donate today.</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#why-donate">Why Donate</a>
+        <a href="#eligibility">Eligibility</a>
+        <a href="#find-camps">Find Camps</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container">
+        <section id="home">
+            <h2>Welcome to our Blood Donation Awareness Site</h2>
+            <p>Every year, millions of lives are saved through the generosity of blood donors. Your contribution can make a profound difference, offering hope and a second chance to those in need. Join us in making a positive impact on our community's health and well-being.</p>
+            <marquee behavior="scroll" direction="left">"Give blood, give plasma, share life, share often."</marquee>
+            <a href="#find-camps" class="cta-button">Find a Blood Donation Camp Near You!</a>
+        </section>
+
+        <section id="why-donate">
+            <h2>Why Donate Blood?</h2>
+            <div class="importance-section">
+                <!-- Replace with your image URL or local path -->
+                <img src="blood.jpg" alt="Blood Donation Campaign Image">
+                <p>Blood donation is a selfless act that can save lives in many situations, including accidents, surgeries, and for patients with chronic illnesses.  Donating blood is safe and simple, and the process usually takes around 30 minutes, {Link: according to e-Raktkosh https://eraktkosh.mohfw.gov.in/BLDAHIMS/bloodbank/donateblood.cnt} [1].  By donating blood, you contribute to a vital resource that is constantly in demand. Your one donation can help up to three people, giving them a chance to recover and live healthier lives.</p>
+            </div>
+            <ul>
+                <li>Supports patients undergoing surgery and organ transplants.</li>
+                <li>Provides essential blood components for cancer patients.</li>
+                <li>Assists individuals suffering from accidents and trauma.</li>
+                <li>Helps patients with chronic diseases like thalassemia and anemia.</li>
+            </ul>
+        </section>
+
+        <section id="eligibility">
+            <h2>Am I Eligible to Donate Blood?</h2>
+            <p>Generally, you are eligible to donate blood if you are:</p>
+            <ul>
+                <li>At least 18 years old.</li>
+                <li>Weigh at least 45 kgs.</li>
+                <li>In good general health, {Link: according to e-Raktkosh https://eraktkosh.mohfw.gov.in/BLDAHIMS/bloodbank/donateblood.cnt} [1].</li>
+            </ul>
+            <p>There might be other specific criteria depending on the regulations in your area. Please consult with a healthcare professional or blood bank for detailed guidelines.</p>
+        </section>
+
+        <section id="find-camps">
+            <h2>Find Blood Donation Camps and Blood Banks</h2>
+            <p>Locate nearby blood donation camps and blood banks easily. {Link: e-Raktkosh provides a nearby blood bank search tool https://eraktkosh.mohfw.gov.in/BLDAHIMS/bloodbank/donateblood.cnt} [1].</p>
+            <!-- You can integrate a map or a search function here using JavaScript and APIs -->
+            <form>
+                <label for="location">Enter your location:</label>
+                <input type="text" id="location" name="location">
+                <button type="submit">Search</button>
+            </form>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Have questions or need more information? Feel free to reach out to us.</p>
+            <form>
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" name="name"><br><br>
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email"><br><br>
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="5"></textarea><br><br>
+                <input type="submit" value="Submit">
+            </form>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Blood Donation Awareness. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
